@@ -1,2 +1,3 @@
-# rapid-api-service-qv39
-Automated issue comment bot repository
+# Rapid Api Service Qv39
+
+Automated issue comment bot repository.
